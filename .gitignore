@@ -1,0 +1,12 @@
+node_modules/
+playwright-report/
+test-results/
+.idea/
+.vscode/
+npm-debug.log
+yarn-error.log
+dist/
+.DS_Store
+coverage/
+/.pnp/
+.pnp.js
